@@ -25,10 +25,6 @@ Github: [AdrianGPJ](https://github.com/AdrianGPJ)
 
 Github: [softdrawss](https://github.com/softdrawss)
 
-**Q&A:** Ivette Sanjurjo
-
-Github: [ivetetetete](https://github.com/ivetetetete)
-
 **Code:** Hèctor Garcia
 
 Github: [Neidragon](https://github.com/Neidragon)
