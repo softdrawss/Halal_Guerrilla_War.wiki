@@ -35,12 +35,12 @@ Github: [Paules23](https://github.com/Paules23)
 
 ## Index
 
-- [Art](https://github.com/Neidragon/Halal_Guerrilla/wiki/Art)
-- [Audio](https://github.com/Neidragon/Halal_Guerrilla/wiki/Audio)
-- [Design](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design)
-- [General analysis](https://github.com/Neidragon/Halal_Guerrilla/wiki/General-analysis)
-- [UI](https://github.com/Neidragon/Halal_Guerrilla/wiki/UI)
-- [External links](https://github.com/Neidragon/Halal_Guerrilla/wiki/External-links)
+- [Art](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Art)
+- [Audio](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Audio)
+- [Design](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design)
+- [General analysis](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/General-analysis)
+- [UI](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/UI)
+- [External links](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/External-links)
 
 
 
