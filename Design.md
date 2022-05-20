@@ -1,21 +1,21 @@
 ## Page Content
 
-- [Narrative Structure](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Narrative-Structure)
-- [Analysis of level one](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Analysis-of-level-one)
-- - [Characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/##Characters)
-- - - [Playable characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Playable-characters)
-- - - [Non-playable characters](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Non-playable-characters)
-- - [Weapons](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Characters)
-- - - [Usable by the player](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Usable-by-the-player)
-- - - [Non-usable by the player](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Non-usable-by-the-player)
-- - [Destroyable objects](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Destroyable-objects)
-- - [Vehicles](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Vehicles)
-- [Gameplay](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Gameplay)
-- - [Difficulty](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Difficulty)
-- - [Player movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Player-movement)
-- - [Enemies movement](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Enemies-movement)
-- - [Lives, coins, and points](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Lives-coins-and-points)
-- - [Collision Layout and level map](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design/#Collision-Layout-and-level-map)
+- [Narrative Structure](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Narrative-Structure)
+- [Analysis of level one](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Analysis-of-level-one)
+- - [Characters](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/##Characters)
+- - - [Playable characters](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Playable-characters)
+- - - [Non-playable characters](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Non-playable-characters)
+- - [Weapons](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Characters)
+- - - [Usable by the player](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Usable-by-the-player)
+- - - [Non-usable by the player](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Non-usable-by-the-player)
+- - [Destroyable objects](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Destroyable-objects)
+- - [Vehicles](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Vehicles)
+- [Gameplay](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Gameplay)
+- - [Difficulty](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Difficulty)
+- - [Player movement](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Player-movement)
+- - [Enemies movement](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Enemies-movement)
+- - [Lives, coins, and points](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Lives-coins-and-points)
+- - [Collision Layout and level map](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design/#Collision-Layout-and-level-map)
 
 # Narrative Structure
 
@@ -123,7 +123,7 @@ Collision layout
 
 Level 1 map
 
-[Click here](https://github.com/Neidragon/Halal_Guerrilla/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla_War_ARC_Map_Level1.png) to see the map of the first level.
+[Click here](https://github.com/softdrawss/Halal_Guerrilla_War/blob/c60966b478a8b22e23dd446a9fb410a1efff0615/Spridesheets/Guerrilla_War_ARC_Map_Level1.png) to see the map of the first level.
 
 # External Links
 
@@ -140,6 +140,6 @@ Also to get all the screenshots and to actually play the game we used an emulato
 
 ***
 
-Go [Up](https://github.com/Neidragon/Halal_Guerrilla/wiki/Design) or return [Home](https://github.com/Neidragon/Halal_Guerrilla/wiki).
+Go [Up](https://github.com/softdrawss/Halal_Guerrilla_War/wiki/Design) or return [Home](https://github.com/softdrawss/Halal_Guerrilla_War/wiki).
 
 
